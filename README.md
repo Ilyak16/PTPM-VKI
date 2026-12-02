@@ -14,8 +14,7 @@
 
 Вам необходимо разработать проект автоматизированного UI-тестирования, демонстрирующий применение паттерна Page Object Model. Для реализации выберите **один** из предложенных веб-проектов:
 
-1. **Simple Calculator:** [https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/](https://www.globalsqa.com/angularJs-protractor/SimpleCalculator/)
-2. **Search Filter:** [https://www.globalsqa.com/angularJs-protractor/SearchFilter/](https://www.globalsqa.com/angularJs-protractor/SearchFilter/)
+1. **Simple Calculator:** [https://zub.formake.ru/]
 
 Проект должен состоять из следующих логических компонентов:
 
@@ -76,8 +75,3 @@ calculator_tests/
    python -m unittest discover -s tests
    ```
 
-## 📚 Полезные ссылки
-
-- [Документация Selenium WebDriver](https://www.selenium.dev/documentation/)
-- [Паттерн Page Object Model на Хабре](https://habr.com/ru/companies/otus/articles/888450/)
-- [Документация модуля unittest](https://docs.python.org/3/library/unittest.html)
