@@ -10,7 +10,7 @@ from pages.calculator_page import CalculatorPage
 def _build_chrome_options() -> Options:
     """Create ChromeOptions, running headless by default unless HEADLESS=0."""
     options = Options()
-    if os.getenv("HEADLESS", "1") != "0":
+    if os.getenv("HEADLESS", "0") != "1":
         options.add_argument("--headless=new")
     options.add_argument("--no-sandbox")
     options.add_argument("--disable-dev-shm-usage")

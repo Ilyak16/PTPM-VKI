@@ -12,7 +12,6 @@ NumberLike = Union[int, float, str]
 
 
 class CalculatorPage:
-    """Page Object for the Simple Calculator web application."""
 
     URL = "https://zub.formake.ru/"
 
@@ -27,7 +26,6 @@ class CalculatorPage:
     _RESULT_LABEL = (By.CSS_SELECTOR, "b.result")
 
     def __init__(self, driver: WebDriver, timeout: int = 10) -> None:
-        """Initialize the page object with a WebDriver instance."""
         self._driver = driver
         self._wait = WebDriverWait(driver, timeout)
 
